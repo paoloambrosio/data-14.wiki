@@ -34,7 +34,7 @@
 
 ### Linux
 
-  * Operating System setup and debugging with [KVM](KVM.md)
+  * Operating System setup and debugging with [KVM](KVM)
 
 ### Windows
 

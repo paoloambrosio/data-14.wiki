@@ -3,15 +3,15 @@
 **This project is almost dead. It was published with the hope that it could be useful to someone.**
 
   * Basics
-    * [Download and compile](Compile.md)
-    * [Basic Linux usage](Usage.md)
-  * [Architecture](Architecture.md)
-    * [Dispatcher](Dispatcher.md)
-    * [Filesystem module](FilesystemModule.md)
-    * [Local database storage](Database.md)
+    * [Download and compile](Compile)
+    * [Basic Linux usage](Usage)
+  * [Architecture](Architecture)
+    * [Dispatcher](Dispatcher)
+    * [Filesystem module](FilesystemModule)
+    * [Local database storage](Database)
   * Development
-    * [Source tree](Source.md)
-    * [Notes](Notes.md)
-  * [FAQ](FAQ.md)
+    * [Source tree](Source)
+    * [Notes](Notes)
+  * [FAQ](FAQ)
 
 Thanks to Frantisek Hrbata for developing the [RedirFS](http://www.redirfs.org/) module, on which the Linux file system filter is based.

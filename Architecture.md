@@ -1,6 +1,6 @@
 # Architecture
 
-The system is based on a generic message passing component (called [dispatcher](Dispatcher.md)) between pluggable modules. This allows the design of specialized components to get a finer backup granularity (as database transactions), restore interfaces, storage methods, etc.
+The system is based on a generic message passing component (called [dispatcher](Dispatcher)) between pluggable modules. This allows the design of specialized components to get a finer backup granularity (as database transactions), restore interfaces, storage methods, etc.
 
 There are two actions that a module can do:
 
@@ -13,9 +13,9 @@ When a message is produced and passed to the dispatcher, it is delivered to ever
 
 The needed modules for the backup system are:
 
-  * [Filesystem module](FilesystemModule.md) - intercepts file changes and sends them to the dispatcher
+  * [Filesystem module](FilesystemModule) - intercepts file changes and sends them to the dispatcher
   * Console restore interface - console software to restore file versions
-  * [Local database storage](Database.md) - stores the file changes in a local database (sqlite, postgresql, ...)
+  * [Local database storage](Database) - stores the file changes in a local database (sqlite, postgresql, ...)
   * Remote server storage - remote connection to a storage server
 
 Some useful ones:

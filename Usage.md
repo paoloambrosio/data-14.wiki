@@ -22,7 +22,7 @@ After issuing the "prepare" and "load" commands, you can run any system command 
 
 ### Manual startup (the hard way)
 
-You need a virtual machine... don't even think about installing it on a real system! Please read  the [build instructions](Compile.md) for how to build the needed kernel modules and user space daemon.
+You need a virtual machine... don't even think about installing it on a real system! Please read  the [build instructions](Compile) for how to build the needed kernel modules and user space daemon.
 
 Once you have the kernel modules and the user space daemon, you can start the process by:
 
